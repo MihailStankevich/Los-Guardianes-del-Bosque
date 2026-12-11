@@ -7,12 +7,9 @@ seaborn
 plotly
 scikit-learn
 xgboost
-lightgbm
 shap
-optuna
-doubleml
-graphviz
 ipykernel
 ipywidgets
-geopy
 tensorflow
+nbformat
+nbclient
