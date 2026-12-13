@@ -153,6 +153,8 @@ Los hitos son acumulativos: cada cuaderno empieza con el contenido completo de l
 
 ## Demo web
 
+Web en marcha: <https://stankevich1515-guardianes-del-bosque.hf.space/>
+
 `demo/` contiene una web interactiva para la presentación: eliges el punto en un mapa, el tiempo del día, el peligro y el combustible, y devuelve las hectáreas previstas, la probabilidad de pasar de 1 ha y de 5 ha, la acción recomendada y qué variables empujan la predicción. Usa los mismos modelos finales del proyecto. Cómo arrancarla en local y subirla a Hugging Face Spaces: `demo/README.md`.
 
 ## Uso de IA
